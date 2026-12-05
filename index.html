@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arpon | Furniture & Home Decor Showroom</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand">ARPON<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">☰</button>
+      <nav class="main-nav" id="mainNav">
+        <ul>
+          <li><a href="index.html" class="active">Showroom</a></li>
+          <li><a href="catalog.html">Collections</a></li>
+          <li><a href="planner.html">Budget Planner <span class="badge" id="navBudgetCount">0</span></a></li>
+          <li><a href="tips.html">Design & Care</a></li>
+          <li><a href="contact.html">Visit & Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Architectural Living & Tactile Craft</p>
+          <h1>Curated spaces built for everyday stillness.</h1>
+          <p class="lead">
+            Explore thoughtfully proportioned furniture across four signature room styles. Inspect exact dimensions, authentic materials, and calculate your room budget before visiting our showroom.
+          </p>
+          <div class="hero-actions">
+            <a href="catalog.html" class="btn btn-primary">Explore Catalog</a>
+            <a href="planner.html" class="btn btn-outline">Open Budget Calculator</a>
+          </div>
+          <ul class="hero-metrics">
+            <li><strong>4</strong><span>Curated Room Styles</span></li>
+            <li><strong>100%</strong><span>Kiln-Dried Hardwoods</span></li>
+            <li><strong>Live</strong><span>Room Cost Estimator</span></li>
+          </ul>
+        </div>
+        <div class="hero-visual">
+          <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1000&q=80" alt="Warm minimalist living room with oak sofa and travertine table">
+          <div class="hero-caption">
+            <span>Featured Vignette:</span> Solis Organic Modern Living Set
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="room-galleries">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Room Style Galleries</p>
+            <h2>Shop by Space & Atmosphere</h2>
+          </div>
+          <a href="catalog.html" class="text-link">Filter All Pieces →</a>
+        </div>
+
+        <div class="gallery-grid">
+          <article class="room-card">
+            <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1000&q=80" alt="Living Room Collection">
+            <div class="room-overlay">
+              <span class="tag">01 / Living Room</span>
+              <h3>Warm Minimalist & Japandi Lounges</h3>
+              <p>Low-profile linen sofas, solid ash coffee tables, and hand-woven wool rugs.</p>
+              <a href="catalog.html?room=Living+Room" class="btn btn-light">View Living Room</a>
+            </div>
+          </article>
+
+          <article class="room-card">
+            <img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=900&q=80" alt="Bedroom Collection">
+            <div class="room-overlay">
+              <span class="tag">02 / Bedroom</span>
+              <h3>Restorative Sanctuaries</h3>
+              <p>Rattan-inlaid bed frames, fluted nightstands, and warm ambient lighting.</p>
+              <a href="catalog.html?room=Bedroom" class="btn btn-light">View Bedroom</a>
+            </div>
+          </article>
+
+          <article class="room-card">
+            <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80" alt="Kitchen and Dining Collection">
+            <div class="room-overlay">
+              <span class="tag">03 / Kitchen & Dining</span>
+              <h3>Gathering Tables & Counter Stools</h3>
+              <p>Solid acacia dining tables, sculptural oak chairs, and stoneware accents.</p>
+              <a href="catalog.html?room=Kitchen" class="btn btn-light">View Kitchen</a>
+            </div>
+          </article>
+
+          <article class="room-card room-card-wide">
+            <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1100&q=80" alt="Home Office Collection">
+            <div class="room-overlay">
+              <span class="tag">04 / Home Office</span>
+              <h3>Focused Studios & Ergonomic Craft</h3>
+              <p>Walnut executive desks, full-grain leather task chairs, and modular shelving.</p>
+              <a href="catalog.html?room=Office" class="btn btn-light">View Office</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container split-feature">
+        <div>
+          <p class="eyebrow">Plan Before You Visit</p>
+          <h2>Transparent Dimensions & Live Room Budgeting</h2>
+          <p>
+            Every Arpon piece includes full width, depth, height, and material composition specs. Add items directly from our catalog into your personal Room Budget Calculator to check total cost and spatial fit in real time.
+          </p>
+          <ol class="step-list">
+            <li><strong>Browse & Filter:</strong> Narrow pieces by room, aesthetic style, and price range.</li>
+            <li><strong>Verify Specs:</strong> Check exact centimeter dimensions and timber/fabric finishes.</li>
+            <li><strong>Calculate Total:</strong> Build a room quote and compare it against your target budget.</li>
+          </ol>
+          <a href="planner.html" class="btn btn-primary">Launch Room Budget Calculator</a>
+        </div>
+        <div class="spec-preview-card">
+          <div class="spec-header">
+            <span>Sample Spec Sheet</span>
+            <span class="pill">In Showroom</span>
+          </div>
+          <h3>Tala 3-Seater Linen Sofa</h3>
+          <ul class="spec-list">
+            <li><span>Dimensions:</span> <strong>220 cm W × 92 cm D × 78 cm H</strong></li>
+            <li><span>Seat Height:</span> <strong>42 cm</strong></li>
+            <li><span>Frame Material:</span> <strong>Kiln-Dried Philippine Mahogany</strong></li>
+            <li><span>Upholstery:</span> <strong>Belgian Oat Linen Blend</strong></li>
+            <li><span>Price:</span> <strong>₱48,500</strong></li>
+          </ul>
+          <a href="catalog.html" class="btn btn-outline full-width">Inspect Full Catalog</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="brand footer-brand">ARPON<span>.</span></a>
+        <p>Architectural furniture and home décor curated for warm, enduring interiors.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="index.html">Room Galleries</a></li>
+          <li><a href="catalog.html">Product Catalog</a></li>
+          <li><a href="planner.html">Room Budget Calculator</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="tips.html">Interior Design Tips</a></li>
+          <li><a href="tips.html#care-guide">Material Care Guide</a></li>
+          <li><a href="contact.html">Showroom Location & Map</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Flagship Showroom</h4>
+        <p>214 Chino Roces Ave., Makati City<br>Tue – Sun: 10:00 AM – 7:00 PM</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 Arpon Furniture & Home Décor Showroom. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

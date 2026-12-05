@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Showroom Location & Contact | Arpon Showroom</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand">ARPON<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">☰</button>
+      <nav class="main-nav" id="mainNav">
+        <ul>
+          <li><a href="index.html">Showroom</a></li>
+          <li><a href="catalog.html">Collections</a></li>
+          <li><a href="planner.html">Budget Planner <span class="badge" id="navBudgetCount">0</span></a></li>
+          <li><a href="tips.html">Design & Care</a></li>
+          <li><a href="contact.html" class="active">Visit & Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <p class="eyebrow">Experience Tactile Craft in Person</p>
+        <h1>Showroom Location & Contact</h1>
+        <p>Visit our flagship gallery to test seating comfort, inspect wood and fabric swatches, or schedule a complimentary space-planning session.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <div class="card-box">
+            <h2>Manila Flagship Showroom</h2>
+            <ul class="contact-details">
+              <li>
+                <strong>Address</strong>
+                <span>214 Chino Roces Avenue, Legazpi Village, Makati City, Metro Manila</span>
+              </li>
+              <li>
+                <strong>Showroom Hours</strong>
+                <span>Tuesday – Sunday: 10:00 AM – 7:00 PM (Closed Mondays)</span>
+              </li>
+              <li>
+                <strong>Telephone & Viber</strong>
+                <span>+63 (02) 8842-9104 / +63 917 554 2890</span>
+              </li>
+              <li>
+                <strong>Email</strong>
+                <span>concierge@arponshowroom.ph</span>
+              </li>
+            </ul>
+
+            <div class="map-frame">
+              <iframe
+                title="Arpon Showroom Location Map in Makati City"
+                src="https://www.openstreetmap.org/export/embed.html?bbox=121.0110%2C14.5500%2C121.0225%2C14.5585&layer=mapnik&marker=14.5542%2C121.0168"
+                loading="lazy">
+              </iframe>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap">
+          <div class="card-box">
+            <h2>Book a Consultation or Send an Inquiry</h2>
+            <p class="muted">Have questions about custom wood finishes, lead times, or your saved room budget? Message our interior specialists.</p>
+
+            <form id="contactForm" class="styled-form">
+              <div class="form-group">
+                <label for="fullName">Full Name</label>
+                <input type="text" id="fullName" name="fullName" placeholder="e.g., Gabriel Santos" required>
+              </div>
+
+              <div class="form-group">
+                <label for="emailAddress">Email Address</label>
+                <input type="email" id="emailAddress" name="emailAddress" placeholder="gabriel@example.com" required>
+              </div>
+
+              <div class="form-group">
+                <label for="inquiryType">Inquiry Purpose</label>
+                <select id="inquiryType" name="inquiryType">
+                  <option value="Showroom Visit">Book a Showroom Walkthrough</option>
+                  <option value="Room Budget Quote">Request Official Quote from Budget Planner</option>
+                  <option value="Custom Dimensions">Custom Dimensions / Material Swatches</option>
+                  <option value="Delivery">Delivery & Installation Inquiry</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="messageBox">Project Details / Message</label>
+                <textarea id="messageBox" name="messageBox" rows="5" placeholder="Tell us about your room dimensions, preferred style, or questions..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary full-width">Send Message</button>
+              <p class="form-feedback" id="formFeedback" role="status"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="brand footer-brand">ARPON<span>.</span></a>
+        <p>Architectural furniture and home décor curated for warm, enduring interiors.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="index.html">Room Galleries</a></li>
+          <li><a href="catalog.html">Product Catalog</a></li>
+          <li><a href="planner.html">Room Budget Calculator</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="tips.html">Interior Design Tips</a></li>
+          <li><a href="tips.html#care-guide">Material Care Guide</a></li>
+          <li><a href="contact.html">Showroom Location & Map</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Flagship Showroom</h4>
+        <p>214 Chino Roces Ave., Makati City<br>Tue – Sun: 10:00 AM – 7:00 PM</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 Arpon Furniture & Home Décor Showroom. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

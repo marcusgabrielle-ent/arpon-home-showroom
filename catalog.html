@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Collections & Specs | Arpon Showroom</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand">ARPON<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">☰</button>
+      <nav class="main-nav" id="mainNav">
+        <ul>
+          <li><a href="index.html">Showroom</a></li>
+          <li><a href="catalog.html" class="active">Collections</a></li>
+          <li><a href="planner.html">Budget Planner <span class="badge" id="navBudgetCount">0</span></a></li>
+          <li><a href="tips.html">Design & Care</a></li>
+          <li><a href="contact.html">Visit & Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <p class="eyebrow">Catalog & Technical Specifications</p>
+        <h1>Furniture & Home Décor Collections</h1>
+        <p>Filter by room, design style, or price bracket. Click any piece for full dimensions, material breakdown, or add it straight to your Room Budget Calculator.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar" aria-label="Product Filters">
+          <div class="filter-group">
+            <label for="filterRoom">Room</label>
+            <select id="filterRoom">
+              <option value="All">All Rooms</option>
+              <option value="Living Room">Living Room</option>
+              <option value="Bedroom">Bedroom</option>
+              <option value="Kitchen">Kitchen & Dining</option>
+              <option value="Office">Home Office</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="filterStyle">Style</label>
+            <select id="filterStyle">
+              <option value="All">All Styles</option>
+              <option value="Japandi">Japandi</option>
+              <option value="Modern Organic">Modern Organic</option>
+              <option value="Mid-Century">Mid-Century</option>
+              <option value="Industrial">Industrial</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="filterPrice">Price Range</label>
+            <select id="filterPrice">
+              <option value="All">All Prices</option>
+              <option value="under15k">Under ₱15,000</option>
+              <option value="15kto35k">₱15,000 – ₱35,000</option>
+              <option value="above35k">Above ₱35,000</option>
+            </select>
+          </div>
+
+          <button type="button" class="btn btn-outline" id="resetFilters">Reset Filters</button>
+        </div>
+
+        <div class="catalog-meta">
+          <p id="resultCount">Showing 12 products</p>
+          <a href="planner.html" class="text-link">View Selected Items in Budget Planner →</a>
+        </div>
+
+        <div class="product-grid" id="productGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal-backdrop" id="productModal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="closeModal" aria-label="Close specification modal">×</button>
+      <div class="modal-body" id="modalContent"></div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="brand footer-brand">ARPON<span>.</span></a>
+        <p>Architectural furniture and home décor curated for warm, enduring interiors.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="index.html">Room Galleries</a></li>
+          <li><a href="catalog.html">Product Catalog</a></li>
+          <li><a href="planner.html">Room Budget Calculator</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="tips.html">Interior Design Tips</a></li>
+          <li><a href="tips.html#care-guide">Material Care Guide</a></li>
+          <li><a href="contact.html">Showroom Location & Map</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Flagship Showroom</h4>
+        <p>214 Chino Roces Ave., Makati City<br>Tue – Sun: 10:00 AM – 7:00 PM</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 Arpon Furniture & Home Décor Showroom. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

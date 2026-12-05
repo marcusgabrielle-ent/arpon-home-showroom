@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Room Budget Calculator | Arpon Showroom</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand">ARPON<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">☰</button>
+      <nav class="main-nav" id="mainNav">
+        <ul>
+          <li><a href="index.html">Showroom</a></li>
+          <li><a href="catalog.html">Collections</a></li>
+          <li><a href="planner.html" class="active">Budget Planner <span class="badge" id="navBudgetCount">0</span></a></li>
+          <li><a href="tips.html">Design & Care</a></li>
+          <li><a href="contact.html">Visit & Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <p class="eyebrow">Space & Financial Planning</p>
+        <h1>Room Budget Calculator</h1>
+        <p>Set your target budget, add furniture pieces from the showroom catalog, adjust quantities, and track your live total on screen.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container planner-layout">
+        <div class="planner-left">
+          <div class="card-box">
+            <h2>Quick-Add Showroom Item</h2>
+            <p class="muted">Pick any piece directly or browse the <a href="catalog.html" class="text-link">full catalog with photos</a>.</p>
+            <div class="quick-add-row">
+              <select id="quickAddSelect" aria-label="Select furniture piece to add"></select>
+              <button type="button" class="btn btn-primary" id="quickAddBtn">Add Item</button>
+            </div>
+          </div>
+
+          <div class="card-box">
+            <div class="box-header">
+              <h2>Selected Room Pieces</h2>
+              <button type="button" class="btn-text-danger" id="clearBudgetBtn">Clear All</button>
+            </div>
+            <div id="budgetItemsList"></div>
+          </div>
+        </div>
+
+        <aside class="planner-summary">
+          <div class="card-box summary-sticky">
+            <h2>Live Budget Breakdown</h2>
+
+            <div class="budget-target-control">
+              <label for="targetBudgetInput">Your Target Budget (₱)</label>
+              <input type="number" id="targetBudgetInput" value="100000" min="5000" step="1000">
+            </div>
+
+            <div class="progress-wrap">
+              <div class="progress-bar">
+                <div class="progress-fill" id="budgetProgressFill"></div>
+              </div>
+              <p class="progress-label" id="budgetStatusText">0% of target budget used</p>
+            </div>
+
+            <ul class="summary-lines">
+              <li><span>Furniture Subtotal</span><strong id="summarySubtotal">₱0</strong></li>
+              <li><span>White-Glove Delivery & Assembly (5%)</span><strong id="summaryDelivery">₱0</strong></li>
+              <li class="total-line"><span>Estimated Room Total</span><strong id="summaryGrandTotal">₱0</strong></li>
+              <li><span>Remaining Balance</span><strong id="summaryRemaining">₱100,000</strong></li>
+            </ul>
+
+            <a href="contact.html" class="btn btn-primary full-width">Book Showroom Consultation</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="brand footer-brand">ARPON<span>.</span></a>
+        <p>Architectural furniture and home décor curated for warm, enduring interiors.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="index.html">Room Galleries</a></li>
+          <li><a href="catalog.html">Product Catalog</a></li>
+          <li><a href="planner.html">Room Budget Calculator</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="tips.html">Interior Design Tips</a></li>
+          <li><a href="tips.html#care-guide">Material Care Guide</a></li>
+          <li><a href="contact.html">Showroom Location & Map</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Flagship Showroom</h4>
+        <p>214 Chino Roces Ave., Makati City<br>Tue – Sun: 10:00 AM – 7:00 PM</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 Arpon Furniture & Home Décor Showroom. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
